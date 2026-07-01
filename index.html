@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Wanderers Collective | Travel Agency</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo"><u>The Wanderers <span>Collective</span></u></div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#groups">Group Travel</a></li>
+                <li><a href="#book">Book Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="hero" id="home">
+        <h1>Discover the World Together</h1>
+        <p>Expertly curated itineraries for explorers, families, and massive collectives.</p>
+        <a href="#book">
+            <button class="cta-button">Start Your Journey</button>
+        </a>
+    </div>
+
+    <main>
+        <h2 class="section-title" id="destinations">Featured Expeditions</h2>
+        
+        <section class="destinations-grid">
+            <!-- Article 1 -->
+            <article class="card">
+                <figure>
+                    <img src="https://picsum.photos/seed/somnath/600/400" alt="Ancient architecture in Gujarat">
+                    <figcaption>The Saurashtra Heritage Trail</figcaption>
+                </figure>
+                <div class="card-content">
+                    <h3>Gujarat Exploration</h3>
+                    <p>Immerse yourself in history. Journey from the divine coasts of <strong>Somnath</strong> and <strong>Dwarka</strong> to the ancient hills of <mark>Junagadh</mark>.</p>
+                    <hr style="margin: 10px 0; border: 0; border-top: 1px solid #eee;">
+                    <p><small><em>Includes premium transportation and guided historical tours.</em></small></p>
+                </div>
+            </article>
+
+            <!-- Article 2 -->
+            <article class="card">
+                <figure>
+                    <img src="https://picsum.photos/seed/munnar/600/400" alt="Lush green tea plantations">
+                    <figcaption>The Southern India Expedition</figcaption>
+                </figure>
+                <div class="card-content">
+                    <h3>Kerala & Tamil Nadu</h3>
+                    <p>Experience the mist of <strong>Munnar</strong>, the rich heritage of <strong>Madurai</strong>, and stand at the edge of the subcontinent in <strong>Kanyakumari</strong>.</p>
+                    <hr style="margin: 10px 0; border: 0; border-top: 1px solid #eee;">
+                    <p><small><em>Perfect blend of nature, architecture, and coastal beauty.</em></small></p>
+                </div>
+            </article>
+
+            <!-- Article 3 -->
+            <article class="card">
+                <figure>
+                    <img src="https://picsum.photos/seed/mountains/600/400" alt="Snow capped mountains">
+                    <figcaption>The Himalayan Escape</figcaption>
+                </figure>
+                <div class="card-content">
+                    <h3>Northern Peaks</h3>
+                    <p>Escape the heat and find peace in the high-altitude serenity of the Himalayas. Perfect for adventure seekers and audiophiles seeking absolute silence.</p>
+                    <hr style="margin: 10px 0; border: 0; border-top: 1px solid #eee;">
+                    <p><small><em>Features trekking, camping, and bonfire nights.</em></small></p>
+                </div>
+            </article>
+        </section>
+
+        <section class="group-packages" id="groups">
+            <h3>Specialty Multi-Family Packages</h3>
+            <p>We specialize in logistics for large collectives. Our flagship offering is designed specifically for <strong>groups of 12</strong> (perfectly accommodating 3 families of four). We handle the complex train timings, bus charters, and multi-room hotel bookings so you don't have to.</p>
+            
+            <blockquote>
+                "The Wanderers Collective perfectly synchronized our itinerary across four different cities. The 12 of us traveled without a single logistical hitch!" <br>
+                <cite>— A Happy Traveler</cite>
+            </blockquote>
+
+            <h4>Sample 5-Day Multi-Family Itinerary</h4>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Day</th>
+                        <th>Activity</th>
+                        <th>Logistics</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Day 1</td>
+                        <td>Arrival & Local Sightseeing</td>
+                        <td>12-seater AC Tempo Traveler provided</td>
+                    </tr>
+                    <tr>
+                        <td>Day 2</td>
+                        <td>Heritage Temple Tour & Coastline Visit</td>
+                        <td>Guided group tour included</td>
+                    </tr>
+                    <tr>
+                        <td>Day 3</td>
+                        <td>Intercity Transit</td>
+                        <td>Pre-booked connecting train berths (Together)</td>
+                    </tr>
+                    <tr>
+                        <td>Day 4</td>
+                        <td>Mountain Excursion</td>
+                        <td>Group trekking and cable car</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="booking-section" id="book">
+            <h2 style="margin-bottom: 20px; color: white;">Plan Your Next Trip</h2>
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name" required placeholder="John Doe">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" required placeholder="john@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="destination">Interested Destination:</label>
+                    <select id="destination" name="destination">
+                        <option value="saurashtra">Saurashtra Heritage</option>
+                        <option value="south-india">Southern India</option>
+                        <option value="himalayas">Himalayan Escape</option>
+                        <option value="custom">Custom Itinerary</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="travelers">Number of Travelers:</label>
+                    <input type="number" id="travelers" name="travelers" min="1" max="50" value="12">
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="message">Special Requirements (e.g., specific train timings, room preferences):</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Tell us about your group's needs..."></textarea>
+                </div>
+
+                <div class="form-group full-width">
+                    <button type="submit" class="cta-button" style="width: 100%;">Request Quote</button>
+                </div>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 The Wanderers Collective. All rights reserved.</p>
+        <p>Built with <abbr title="HyperText Markup Language">HTML5</abbr> & <abbr title="Cascading Style Sheets">CSS3</abbr> | <a href="#">Privacy Policy</a></p>
+    </footer>
+
+</body>
+</html>
